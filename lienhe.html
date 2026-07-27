@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+    <title>Liên hệ</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-secondary my-bg-color shadow ">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <b class="fs-2">ĐẶC SẢN LÊN MEN</b>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link " aria-current="page" href="trangchu.html">Trang chủ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " aria-current="page" href="gioithieu.html">Giới thiệu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " aria-current="page" href="sanpham.html">Sản phẩm</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="lienhe.html">Liên hệ</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex">
+                        <button class="btn btn-outline-dark m-1 position-relative" type="button" id="btn-giohang">
+                            <a class="nav-link " aria-current="page" href="giohang.html">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </a>
+                            <span class="cart-badge" id="cartBadge">0</span>
+                        </button>
+                        <div class="d-flex" id="account">
+                            <button class="btn btn-outline-dark m-1" id="btn-dangky">
+                                <a class="nav-link " aria-current="page" href="dangky.html">Đăng Ký</a>
+                            </button>
+                            <button class="btn btn-dark m-1" type="submit" id="btn-dangnhap">
+                                <a class="nav-link " aria-current="page" href="dangnhap.html">Đăng Nhập</a>
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PAGE HEADER -->
+        <section class="bg-dark text-white text-center py-5">
+            <div class="container py-3">
+                <span class="badge bg-white text-dark rounded-pill px-3 py-2 mb-3 fw-semibold">
+                    Chúng tôi luôn sẵn sàng lắng nghe bạn
+                </span>
+                <h1 class="display-6 fw-bold mb-2">Liên hệ với chúng tôi</h1>
+                <p class="lead opacity-75 mb-0">
+                    Có thắc mắc về sản phẩm, muốn đặt hàng số lượng lớn hay chỉ đơn giản là góp ý —
+                    hãy để lại lời nhắn, chúng tôi phản hồi trong vòng 24 giờ.
+                </p>
+            </div>
+        </section>
+
+        <!-- THÔNG TIN LIÊN HỆ + FORM -->
+        <section class="py-5">
+            <div class="container py-4">
+                <div class="row g-4 g-lg-5">
+
+                    <!-- Cột thông tin -->
+                    <div class="col-lg-5">
+                        <h2 class="fs-4 fw-bold mb-4">Thông tin liên hệ</h2>
+
+                        <div class="d-flex align-items-start gap-3 mb-4">
+                            <div class="d-flex align-items-center justify-content-center bg-dark rounded-circle flex-shrink-0"
+                                style="width:48px;height:48px;">
+                                <i class="fa-solid fa-location-dot text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="fs-6 fw-semibold mb-1">Địa chỉ cửa hàng</h3>
+                                <p class="text-muted small mb-0">56 Phố Hàng Bún, Quận Ba Đình, Hà Nội</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-start gap-3 mb-4">
+                            <div class="d-flex align-items-center justify-content-center bg-dark rounded-circle flex-shrink-0"
+                                style="width:48px;height:48px;">
+                                <i class="fa-solid fa-phone text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="fs-6 fw-semibold mb-1">Điện thoại / Hotline</h3>
+                                <p class="text-muted small mb-0">
+                                    <a href="#" class="link-dark text-decoration-none">0987 654 321</a>
+                                    &nbsp;·&nbsp;
+                                    <a href="#" class="link-dark text-decoration-none">1900 6868</a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-start gap-3 mb-4">
+                            <div class="d-flex align-items-center justify-content-center bg-dark rounded-circle flex-shrink-0"
+                                style="width:48px;height:48px;">
+                                <i class="fa-solid fa-envelope text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="fs-6 fw-semibold mb-1">Email</h3>
+                                <p class="text-muted small mb-0">
+                                    <a href="#"
+                                        class="link-dark text-decoration-none">dacsanlenmen@gmail.com</a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-start gap-3 mb-4">
+                            <div class="d-flex align-items-center justify-content-center bg-dark rounded-circle flex-shrink-0"
+                                style="width:48px;height:48px;">
+                                <i class="fa-solid fa-clock text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="fs-6 fw-semibold mb-1">Giờ làm việc</h3>
+                                <p class="text-muted small mb-0">Thứ 2 - Thứ 7: 8:00 - 18:00<br>Chủ nhật: 8:00 - 12:00
+                                </p>
+                            </div>
+                        </div>
+
+                        <hr class="my-4">
+
+                        <h3 class="fs-6 fw-semibold mb-3">Kết nối với chúng tôi</h3>
+                        <div class="d-flex gap-2">
+                            <a href="https://facebook.com/" target="_blank" rel="noopener"
+                                class="btn btn-outline-dark rounded-circle d-flex align-items-center justify-content-center"
+                                style="width:48px;height:48px;" aria-label="Facebook">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+                            <a href="https://instagram.com/" target="_blank" rel="noopener"
+                                class="btn btn-outline-dark rounded-circle d-flex align-items-center justify-content-center"
+                                style="width:48px;height:48px;" aria-label="Instagram">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="https://tiktok.com/" target="_blank" rel="noopener"
+                                class="btn btn-outline-dark rounded-circle d-flex align-items-center justify-content-center"
+                                style="width:48px;height:48px;" aria-label="TikTok">
+                                <i class="fa-brands fa-tiktok"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Cột form -->
+                    <div class="col-lg-7">
+                        <div class="card border-0 shadow-sm">
+                            <div class="card-body p-4 p-md-5">
+                                <h2 class="fs-4 fw-bold mb-1">Gửi lời nhắn cho chúng tôi</h2>
+                                <p class="text-muted small mb-4">Điền thông tin bên dưới, đội ngũ của chúng tôi sẽ liên
+                                    hệ lại sớm nhất.</p>
+
+                                <form id="contactForm" novalidate>
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <label for="hoten" class="form-label">Họ và tên</label>
+                                            <input type="text" class="form-control" id="hoten"
+                                                placeholder="Nguyễn Văn A" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="sdt" class="form-label">Số điện thoại</label>
+                                            <input type="tel" class="form-control" id="sdt" placeholder="09xx xxx xxx">
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="email" class="form-label">Email</label>
+                                            <input type="email" class="form-control" id="email"
+                                                placeholder="*@gmail.com" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="chude" class="form-label">Chủ đề</label>
+                                            <select class="form-select" id="chude">
+                                                <option selected>Tư vấn sản phẩm</option>
+                                                <option>Đặt hàng số lượng lớn</option>
+                                                <option>Khiếu nại / Đổi trả</option>
+                                                <option>Hợp tác kinh doanh</option>
+                                                <option>Khác</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="noidung" class="form-label">Nội dung trao đổi</label>
+                                            <textarea class="form-control" id="noidung" rows="5"
+                                                placeholder="Bạn muốn trao đổi điều gì với chúng tôi?"
+                                                required></textarea>
+                                        </div>
+                                        <div class="col-12">
+                                            <div class="alert alert-success d-none" id="successMsg" role="alert">
+                                                <i class="fa-solid fa-circle-check me-2"></i>Cảm ơn bạn đã liên hệ!
+                                                Chúng tôi sẽ phản hồi trong thời gian sớm nhất.
+                                            </div>
+                                            <button type="submit" class="btn btn-dark fw-semibold px-4">
+                                                <i class="fa-solid fa-paper-plane me-2"></i>Gửi liên hệ
+                                            </button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-body-secondary text-center shadow-sm">
+        <div class="container py-4">
+            <p>Nhận đặt hàng toàn quốc, cam kết nhận hàng nhanh nhất có thể.</p>
+            <p>@ 2026 Bản quyền thuộc về ĐẶC SẢN LÊN MEN.</p>
+            <p>Có thắc mắc vui lòng liên hệ <a class="link-underline link-underline-opacity-0 fw-semibold text-dark" href="lienhe.html">Chúng tôi.</a></p>
+        </div>
+        <button class="btn btn-dark position-fixed rounded-circle bottom-0 end-0 m-4 ">
+            <a href="#top" >
+                <i class="fa-solid fa-arrow-up text-light"></i>
+            </a>
+        </button>
+    </footer>
+</body>
+
+<script src="script.js"></script>
+
+</html>

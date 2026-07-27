@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+
+    <title>Giới thiệu</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-secondary my-bg-color shadow ">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <b class="fs-2">ĐẶC SẢN LÊN MEN</b>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="trangchu.html">Trang chủ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="gioithieu.html">Giới thiệu</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link " aria-current="page" href="sanpham.html">Sản phẩm</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " aria-current="page" href="lienhe.html">Liên hệ</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex" >
+                        <button class="btn btn-outline-dark m-1 position-relative" type="submit" id="btn-giohang">
+                            <a class="nav-link " aria-current="page" href="giohang.html">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </a>
+                            <span class="cart-badge" id="cartBadge">0</span>
+                        </button>
+                        <div class="d-flex" id="account">
+                            <button class="btn btn-outline-dark m-1" id="btn-dangky">
+                                <a class="nav-link " aria-current="page" href="dangky.html">Đăng Ký</a>
+                            </button>
+                            <button class="btn btn-dark m-1" type="submit" id="btn-dangnhap">
+                                <a class="nav-link " aria-current="page" href="dangnhap.html">Đăng Nhập</a>
+                            </button> 
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+     <main >
+
+        <!-- HERO -->
+        <section class="position-relative text-white overflow-hidden">
+            <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark"></div>
+
+            <div class="container position-relative py-5">
+                <div class="row justify-content-center text-center py-4">
+                    <div class="col-lg-9">
+                        <span class="badge bg-white text-dark rounded-pill px-3 py-2 mb-3 fw-semibold">
+                            Đặc sản lên men truyền thống Việt Nam
+                        </span>
+                        <h1 class="display-5 fw-bold mb-3">
+                            Giữ trọn hương vị ông cha, ủ trong từng chum sành, gói trong từng tấm lá
+                        </h1>
+                        <p class="lead mb-4">
+                            Từ hũ dưa cải muối vàng ươm, khoanh nem chua Thanh Hóa, giọt tương Bần sóng sánh
+                            đến vại mắm đậm đà xứ biển — chúng tôi tìm đến tận làng nghề để mang về những
+                            đặc sản lên men nguyên bản nhất của làng quê Việt Nam.
+                        </p>
+                        <div class="d-flex flex-wrap gap-2 justify-content-center">
+                            <a href="sanpham.html" class="btn btn-secondary btn-lg fw-semibold">
+                                <i class="fa-solid fa-basket-shopping me-2"></i>Khám phá sản phẩm
+                            </a>
+                            <a href="#cau-chuyen" class="btn btn-outline-light btn-lg">
+                                Câu chuyện của chúng tôi
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row row-cols-2 row-cols-md-4 g-3 text-center mt-4">
+                    <div class="col">
+                        <div class="bg-white bg-opacity-10 rounded-4 p-3 h-100">
+                            <div class="fs-4 fw-bold">15+ năm</div>
+                            <div class="small opacity-75">Gắn bó với nghề</div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="bg-white bg-opacity-10 rounded-4 p-3 h-100">
+                            <div class="fs-4 fw-bold">20 vùng</div>
+                            <div class="small opacity-75">Làng nghề khắp 3 miền</div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="bg-white bg-opacity-10 rounded-4 p-3 h-100">
+                            <div class="fs-4 fw-bold">100%</div>
+                            <div class="small opacity-75">Lên men tự nhiên</div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="bg-white bg-opacity-10 rounded-4 p-3 h-100">
+                            <div class="fs-4 fw-bold">0%</div>
+                            <div class="small opacity-75">Chất bảo quản, phẩm màu</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CÂU CHUYỆN THƯƠNG HIỆU -->
+        <section id="cau-chuyen" class="py-5">
+            <div class="container py-4">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <span class="text-dark fw-semibold text-uppercase small">Câu chuyện của chúng tôi</span>
+                        <h2 class="fw-bold mb-3">Bắt đầu từ gian bếp của bà</h2>
+                        <p>
+                            ĐẶC SẢN LÊN MEN bắt đầu từ một hình ảnh rất đỗi quen thuộc: những chiếc chum sành
+                            xếp hàng dưới hiên nhà, mẻ dưa cải được xới ra nia đợi lên mốc, vại tương được
+                            canh nắng mỗi sớm mỗi chiều. Chúng tôi lớn lên cùng những hũ đặc sản ấy, và tin
+                            rằng vị chua thanh, mặn mà, ngọt hậu của món ăn lên men xứng đáng được gìn giữ
+                            nguyên vẹn thay vì mai một theo thời gian.
+                        </p>
+                        <p class="mb-4">
+                            Ngày nay, chúng tôi tìm đến tận các làng nghề — từ vùng tương Bần (Hưng Yên),
+                            phường nem chua Thanh Hóa, đến những làng chài ven biển miền Trung làm mắm theo
+                            lối cha truyền con nối — để chọn ra sản phẩm được làm đúng công thức gốc, ủ đủ
+                            ngày đủ tháng, không rút ngắn quy trình vì lợi nhuận.
+                        </p>
+                        <ul class="list-unstyled d-flex flex-column gap-2">
+                            <li><i class="fa-solid fa-circle-check text-dark me-2"></i>Thu mua trực tiếp từ hộ làm nghề, không qua trung gian</li>
+                            <li><i class="fa-solid fa-circle-check text-dark me-2"></i>Ủ men theo mùa, theo đúng thời gian truyền thống</li>
+                            <li><i class="fa-solid fa-circle-check text-dark me-2"></i>Đóng gói thủ công, kiểm định trước khi giao hàng</li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-6">
+                        <img src="images/gioithieu/cau-chuyen-thuong-hieu.webp"
+                            alt="Làng nghề làm tương truyền thống với chum sành phơi nắng"
+                            class="img-fluid rounded-4 shadow w-100 object-fit-cover" style="aspect-ratio: 4/3;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GIÁ TRỊ CỐT LÕI -->
+        <section class="py-5 bg-body-secondary">
+            <div class="container py-4">
+                <div class="row justify-content-center text-center mb-4">
+                    <div class="col-lg-7">
+                        <h2 class="fw-bold mb-2">Vì sao chọn lên men truyền thống?</h2>
+                        <p class="text-muted">
+                            Không chỉ là cách bảo quản của người xưa, lên men tự nhiên còn mang lại hương vị
+                            và giá trị mà công nghiệp hoá khó lòng thay thế.
+                        </p>
+                    </div>
+                </div>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+                    <div class="col">
+                        <div class="card h-100 border-0 shadow-sm text-center p-3">
+                            <div class="mx-auto mb-3 d-flex align-items-center justify-content-center bg-dark rounded-circle" style="width:64px;height:64px;">
+                                <i class="fa-solid fa-leaf fs-4 text-white"></i>
+                            </div>
+                            <h3 class="fs-5 fw-semibold">Tự nhiên 100%</h3>
+                            <p class="text-muted small mb-0">Không chất bảo quản, không phẩm màu, không phụ gia công nghiệp.</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 border-0 shadow-sm text-center p-3">
+                            <div class="mx-auto mb-3 d-flex align-items-center justify-content-center bg-dark rounded-circle" style="width:64px;height:64px;">
+                                <i class="fa-solid fa-heart-pulse fs-4 text-white"></i>
+                            </div>
+                            <h3 class="fs-5 fw-semibold">Tốt cho tiêu hoá</h3>
+                            <p class="text-muted small mb-0">Men vi sinh tự nhiên sinh ra trong quá trình lên men hỗ trợ đường ruột.</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 border-0 shadow-sm text-center p-3">
+                            <div class="mx-auto mb-3 d-flex align-items-center justify-content-center bg-dark rounded-circle" style="width:64px;height:64px;">
+                                <i class="fa-solid fa-clock-rotate-left fs-4 text-white"></i>
+                            </div>
+                            <h3 class="fs-5 fw-semibold">Gìn giữ hương vị xưa</h3>
+                            <p class="text-muted small mb-0">Công thức được truyền qua nhiều thế hệ, không rút ngắn thời gian ủ.</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 border-0 shadow-sm text-center p-3">
+                            <div class="mx-auto mb-3 d-flex align-items-center justify-content-center bg-dark rounded-circle" style="width:64px;height:64px;">
+                                <i class="fa-solid fa-hand-holding-heart fs-4 text-white"></i>
+                            </div>
+                            <h3 class="fs-5 fw-semibold">Làm thủ công tỉ mỉ</h3>
+                            <p class="text-muted small mb-0">Từng mẻ được sơ chế, canh men và đóng gói bằng tay theo bí quyết gia truyền.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DÒNG SẢN PHẨM -->
+        <section class="py-5">
+            <div class="container py-4">
+                <div class="row justify-content-center text-center mb-4">
+                    <div class="col-lg-7">
+                        <h2 class="fw-bold mb-2">Các dòng đặc sản của chúng tôi</h2>
+                        <p class="text-muted">Mỗi vùng miền Việt Nam có một cách lên men riêng — chúng tôi mang tất cả về một mối.</p>
+                    </div>
+                </div>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+                    <div class="col">
+                        <div class="card h-100 border-0 shadow-sm overflow-hidden">
+                            <div class="ratio ratio-4x3">
+                                <img src="images/gioithieu/sp1-dua-muoi.webp"
+                                    alt="Dưa cải, cà pháo, kiệu muối truyền thống" class="object-fit-cover">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="fs-6 fw-semibold">Dưa muối &amp; rau củ lên men</h3>
+                                <p class="text-muted small mb-0">Dưa cải, cà pháo, kiệu, măng chua... muối theo tỷ lệ gia truyền, giòn và chua dịu tự nhiên.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 border-0 shadow-sm overflow-hidden">
+                            <div class="ratio ratio-4x3">
+                                <img src="images/gioithieu/sp2-nem-chua-tre.jpg"
+                                    alt="Nem chua Thanh Hóa gói lá chuối" class="object-fit-cover">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="fs-6 fw-semibold">Nem chua &amp; tré</h3>
+                                <p class="text-muted small mb-0">Thịt heo tươi lên men cùng bì, tỏi, ớt, gói trong lá chuối — món khai vị trứ danh miền Trung.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 border-0 shadow-sm overflow-hidden">
+                            <div class="ratio ratio-4x3">
+                                <img src="images/gioithieu/sp3-tuong-chao.jpg"
+                                    alt="Chợ quê bán đặc sản lên men vùng miền" class="object-fit-cover">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="fs-6 fw-semibold">Tương &amp; chao đậu nành</h3>
+                                <p class="text-muted small mb-0">Đậu tương lên men mốc tự nhiên, ủ trong chum sành phơi nắng hàng tháng trời.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 border-0 shadow-sm bg-body-secondary bg-opacity-25">
+                            <div class="card-body d-flex flex-column justify-content-center text-center p-4">
+                                <div class="mx-auto mb-3 d-flex align-items-center justify-content-center bg-white rounded-circle shadow-sm" style="width:64px;height:64px;">
+                                    <i class="fa-solid fa-bowl-food fs-4 text-dark"></i>
+                                </div>
+                                <h3 class="fs-6 fw-semibold">Mắm &amp; nước chấm vùng miền</h3>
+                                <p class="text-muted small mb-0">Mắm tôm, mắm nêm, mắm cá ủ chượp lâu năm — linh hồn của bữa cơm Việt.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <a href="sanpham.html" class="btn btn-dark px-4">Xem tất cả sản phẩm <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUY TRÌNH -->
+        <section class="py-5 bg-body-secondary">
+            <div class="container py-4">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-5">
+                        <img src="images/gioithieu/quy-trinh.webp"
+                            alt="Rau củ đang lên men trong hũ thủy tinh"
+                            class="img-fluid rounded-4 shadow w-100 object-fit-cover" style="aspect-ratio: 3/4;">
+                    </div>
+                    <div class="col-lg-7">
+                        <span class="text-dark fw-semibold text-uppercase small">Quy trình</span>
+                        <h2 class="fw-bold mb-4">Từ nguyên liệu đến hũ đặc sản trên tay bạn</h2>
+                        <div class="d-flex gap-3 mb-4">
+                            <span class="badge bg-dark rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width:36px;height:36px;">1</span>
+                            <div>
+                                <h3 class="fs-6 fw-semibold mb-1">Tuyển chọn nguyên liệu</h3>
+                                <p class="text-muted small mb-0">Rau củ, thịt, cá, đậu tương tươi sạch, thu mua trực tiếp từ nông dân và ngư dân địa phương.</p>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-3 mb-4">
+                            <span class="badge bg-dark rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width:36px;height:36px;">2</span>
+                            <div>
+                                <h3 class="fs-6 fw-semibold mb-1">Sơ chế theo bí quyết gia truyền</h3>
+                                <p class="text-muted small mb-0">Rửa, phơi héo, rang, giã... mỗi loại đặc sản có một cách sơ chế riêng được truyền qua nhiều thế hệ.</p>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-3 mb-4">
+                            <span class="badge bg-dark rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width:36px;height:36px;">3</span>
+                            <div>
+                                <h3 class="fs-6 fw-semibold mb-1">Ủ lên men tự nhiên</h3>
+                                <p class="text-muted small mb-0">Trong chum sành hoặc lọ thủy tinh, dựa vào nắng, gió và thời gian — không dùng men công nghiệp.</p>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-3">
+                            <span class="badge bg-dark rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width:36px;height:36px;">4</span>
+                            <div>
+                                <h3 class="fs-6 fw-semibold mb-1">Kiểm định &amp; đóng gói</h3>
+                                <p class="text-muted small mb-0">Từng mẻ được nếm thử, kiểm tra kỹ trước khi đóng gói và giao đến tay khách hàng.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAM KẾT -->
+        <section class="py-5">
+            <div class="container py-4">
+                <div class="row row-cols-1 row-cols-md-3 g-4 text-center">
+                    <div class="col">
+                        <i class="fa-solid fa-truck-fast fs-2 text-dark mb-2"></i>
+                        <h3 class="fs-6 fw-semibold">Giao hàng toàn quốc</h3>
+                        <p class="text-muted small mb-0">Cam kết nhận hàng nhanh nhất có thể, đóng gói cẩn thận giữ trọn hương vị.</p>
+                    </div>
+                    <div class="col">
+                        <i class="fa-solid fa-shield-halved fs-2 text-dark mb-2"></i>
+                        <h3 class="fs-6 fw-semibold">An toàn vệ sinh thực phẩm</h3>
+                        <p class="text-muted small mb-0">Nguyên liệu rõ nguồn gốc, quy trình sản xuất được kiểm soát chặt chẽ.</p>
+                    </div>
+                    <div class="col">
+                        <i class="fa-solid fa-award fs-2 text-dark mb-2"></i>
+                        <h3 class="fs-6 fw-semibold">Đúng vị truyền thống</h3>
+                        <p class="text-muted small mb-0">Không rút ngắn thời gian ủ men, giữ nguyên công thức gốc của từng vùng miền.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer class="bg-body-secondary text-center shadow-sm">
+        <div class="container py-4">
+            <p>Nhận đặt hàng toàn quốc, cam kết nhận hàng nhanh nhất có thể.</p>
+            <p>@ 2026 Bản quyền thuộc về ĐẶC SẢN LÊN MEN.</p>
+            <p>Có thắc mắc vui lòng liên hệ <a class="link-underline link-underline-opacity-0 fw-semibold text-dark" href="lienhe.html">Chúng tôi.</a></p>
+        </div>
+        <button class="btn btn-dark position-fixed rounded-circle bottom-0 end-0 m-4 ">
+            <a href="#top" >
+                <i class="fa-solid fa-arrow-up text-light"></i>
+            </a>
+        </button>
+    </footer>
+</body>
+
+<script src="script.js"></script>
+
+</html>
