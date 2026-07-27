@@ -4,5 +4,5 @@ Công nghệ sử dụng :
 - HTML
 - CSS 
 - Javascript
-- Thư viện giao diện: Bootstrap
+- Thư viện giao diện: Bootstrap \
 Đây chỉ là bài cáo cáo cho môn học nhập môn lập trình web (CT188) Đại Học Cần Thơ nên còn nhiều sai sót.
